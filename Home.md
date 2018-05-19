@@ -8,6 +8,7 @@ Python is available in 2 versions namely,
 2. Python 3.x.x
 
 * How does they differ?
+
 Generally, Python 2.x.x is a legacy and Python 3.x.x is the current and future.
 
 * Where  to download the Python .exe files,
