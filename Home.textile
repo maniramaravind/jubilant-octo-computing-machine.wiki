@@ -19,6 +19,12 @@ Python 2.x.x and 3.x.x are downloadable from (https://www.python.org/downloads/)
 After installing python, we ave to include an environmntal variable in our machine (With Windows 10) as follows,
 
 1. Open the windows explorer by simultaneously pressing 'windows key + E'
-2. In the opened window, Right click on the 'This PC' option ()
- 
+2. In the opened window, Right click on the 'This PC' option and select 'Properties', you will be prompted to the window of the system properties
+3. Select, 'Advanced system settings' - You will get the 'System Properties' menu
+4. In 'System Properties' menu, Select the 'Advanced' Tab
+5. In Advanced Tab, select 'Environment Variables' button, which will prompt you to the 'System Properties' dialogue
+6. In 'System Variables' location, click on 'New..' button to add the directory where python has been installed
+7. After clicking on 'New..' button, you will get a new dialogue box with name 'New System Variable', in which give 'Python' as a Variable Name and give the directory where the python was installed: In my case as an example, it is C:\Python27.
+
+
 
