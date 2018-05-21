@@ -25,6 +25,11 @@ After installing python, we ave to include an environmntal variable in our machi
 5. In Advanced Tab, select 'Environment Variables' button, which will prompt you to the 'System Properties' dialogue
 6. In 'System Variables' location, click on 'New..' button to add the directory where python has been installed
 7. After clicking on 'New..' button, you will get a new dialogue box with name 'New System Variable', in which give 'Python' as a Variable Name and give the directory where the python was installed: In my case as an example, it is C:\Python27.
+8. In addition to the above step, we have to add the python directory (where the python has been installed), should also included in the variable called 'Path'. To do that, Select the variable called 'Path' in the 'Environment Variables' menu and click 'Edit'
+9. In the opened 'Edit environment Variable' menu, you can add the python path in 2 ways (in Windows 10),
+   *  First way is, by clicking on 'New' button and paste the Python directory and
+   *  Second way is, by clicking on 'Edit text...' and paste the python directory after including a semicolon in the 
+      'Variable Value' field
 
 
 
