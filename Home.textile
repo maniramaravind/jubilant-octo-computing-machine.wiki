@@ -32,5 +32,6 @@ After installing python, we ave to include an environmntal variable in our machi
       'Variable Value' field
 10. Click 'OK' and close all opened dialogues related to system properties
 
-
-
+To verify the installation of Python, open the command prompt by typing 'cmd' in the start menu, in the opened command prompt type 'python' and enter. It will give the information about the installed python as follows,
+  'Python 2.7.14 (v2.7.14:84471935ed, Sep 16 2017, 20:25:58) [MSC v.1500 64 bit (AMD64)] on win32
+   Type "help", "copyright", "credits" or "license" for more information.
