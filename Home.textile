@@ -41,3 +41,4 @@ To verify the installation of Python, open the command prompt by typing 'cmd' in
 If you get the information as above then Python is successfully installed in your machine, the instalation of python has been completed
                     ----------------------- Python Installation ---------------------------------
 
+Once the Python is installed, then the next consecutive step would be installing a package called Python pip, 
