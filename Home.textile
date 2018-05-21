@@ -30,6 +30,7 @@ After installing python, we ave to include an environmntal variable in our machi
    *  First way is, by clicking on 'New' button and paste the Python directory and
    *  Second way is, by clicking on 'Edit text...' and paste the python directory after including a semicolon in the 
       'Variable Value' field
+10. Click 'OK' and close all opened dialogues related to system properties
 
 
 
