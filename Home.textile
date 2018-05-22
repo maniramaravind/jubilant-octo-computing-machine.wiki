@@ -49,4 +49,6 @@ PIP Installation as follows,
 
 * Double click on the saved file, it will install the pip package in your machine.
 
-* Sometime, even though you have installed the pip package,
+* To verify that the pip package has installed or not, just open 'cmd' window by typing 'cmd' in the start search bar which will get you the cmd prompt with the follwing path 'C:\Users\YourWindowsUsername>'
+
+* 
