@@ -43,4 +43,10 @@ If you get the information as above then Python is successfully installed in you
 
 Once the Python is installed, then the next consecutive step would be installing a package called Python pip, pip is an abbreviation for  'Pip installs packages' or 'Pip installs python' or 'preferred installer program'. Pip is a tool/a package used to install and manage the available python libraries/packages.
 
-It can be downloaded in the following link (https://bootstrap.pypa.io/get-pip.py), if you go to this page tit
+PIP Installation as follows,
+
+* It can be downloaded as follows, Go to the link - https://bootstrap.pypa.io/get-pip.py, and 'Right Click - Save As and save it with .py extension' in your familiar location.
+
+* Double click on the saved file, it will install the pip package in your machine.
+
+* Sometime, even though you have installed the pip package,
