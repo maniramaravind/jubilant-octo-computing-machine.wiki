@@ -126,9 +126,12 @@ In order to write python program, it is recommended to install python program ed
 As this part will go through the python programming in Python 2.x.x:
 1. Python command to print a simple word, 'Hello World!' would be,
       -> print('Hello World!')
+
 2. Python command to get a value and then to print it would be,
       -> raw_input('Enter the input:') 
-         as an example, if you want to print a value after getting it from the user, then the command would look as follows,
+         as an example, if you want to print a value after getting it from the user, then the command would look as follows, 
+         * a = raw_input('Enter the value:');
+         * print('The entered value is: %s' %a);
 
 To get familiar with the python coding, let's get started with the basic programs found from the website, http://www.pythonforbeginners.com/code-snippets-source-code/python-code-examples,
 
