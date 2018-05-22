@@ -139,4 +139,30 @@ To get familiar with the python coding, let's get started with the basic program
    * This library/package is used to query a website's server name, and to parse the available information about the 
      website's server. Inorder to use it, we have to install the package with the help of pip.
    * In the cmd, just type the command "pip install python-whois" - which will download and install the required files 
-     related to the who-is library 
+     related to the who-is library
+   * If the package is installed correctly, then it will give the following information:
+     C:\Users\ramasamy.a>pip install python-whois
+     Collecting python-whois
+     Downloading 
+     https://files.pythonhosted.org/packages/63/8a/8ed58b8b28b6200ce1cdfe4e4f3bbc8b85a79eef2aa615ec2fef511b3d68/python- 
+     whois-0.7.0.tar.gz (82kB)
+     100% |################################| 92kB 1.8MB/s
+     Collecting future (from python-whois)
+     Downloading 
+     https://files.pythonhosted.org/packages/00/2b/8d082ddfed935f3608cc61140df6dcbf0edea1bc3ab52fb6c29ae3e81e85/future- 
+     0.16.0.tar.gz (824kB)
+     100% |################################| 829kB 2.9MB/s
+     Building wheels for collected packages: python-whois, future
+     Running setup.py bdist_wheel for python-whois ... done
+     Stored in directory: 
+     C:\Users\ramasamy.a\AppData\Local\pip\Cache\wheels\06\cb\7d\33704632b0e1bb64460dc2b4dcc81ab212a3d5e52ab32dc531
+     Running setup.py bdist_wheel for future ... done
+     stored in directory: 
+     C:\Users\ramasamy.a\AppData\Local\pip\Cache\wheels\bf\c9\a3\c538d90ef17cf7823fa51fc701a7a7a910a80f6a405bf15b1a
+     Successfully built python-whois future
+     Installing collected packages: future, python-whois
+     Successfully installed future-0.16.0 python-whois-0.7.0
+
+
+     
+   
