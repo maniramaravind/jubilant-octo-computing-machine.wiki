@@ -109,4 +109,7 @@ General Options:
            3. Click on 'Environment Variables...' button, and in the 'Environment Variables' menu, select the 'Path' 
                   variable and click on 'Edit' 'Edit...' and 
            4. In the opened 'Edit environment variable' menu, click on 'New' and paste the following 
-                  location 'C:\Python27\Scripts' 
+                  location 'C:\Python27\Scripts' and
+           5. Click on 'OK' button and close all dialogues.
+
+* Check the installation of the pip package by typing 'pip' in the command window, now it should gives message as mentioned before.
