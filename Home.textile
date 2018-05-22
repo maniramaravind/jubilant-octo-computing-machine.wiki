@@ -102,3 +102,5 @@ General Options:
                               whether a new version of pip is available for
                               download. Implied with --no-index.
   --no-color                  Suppress colored output "
+
+* Sometimes, though the pip package installs correctly, you will get the above message which you suppose to get. It might give you information as 'pip' is not a recognizable command - In order to debug it, Just go to 'System Properties' menu by right clicking on 'This PC' which you will get it with the combination of 'Windows key + E'.
