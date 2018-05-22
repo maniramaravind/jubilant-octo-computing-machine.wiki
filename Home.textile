@@ -117,3 +117,4 @@ General Options:
               ------------------------------------pip installation------------------------------------
 
 Now, we have successfully installed Python and pip package, we are ready to dive into the python program.
+I don't have much experience with python programming,
