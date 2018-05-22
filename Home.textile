@@ -104,5 +104,7 @@ General Options:
   --no-color                  Suppress colored output "
 
 * Sometimes, though the pip package installs correctly, you will get the above message which you suppose to get. It might give you information as  'pip' is not recognized as an internal or external command - In order to debug it, follows steps as mentioned below.
-           1. Just go to 'System Properties' menu by right clicking on 'This PC' which you will get it with the 
-              combination of 'Windows key + E'.
+           1. Press 'Windows key + E' simultaneously, right click on 'This PC', select 'Properties'
+           2. In the 'System' menu, Click on 'Advanced System Settings' which will give you the 'System Properties' menu
+           3. Click on 'Environment Variables...' button, and in the 'Environment Variables' menu, select 'New' button and 
+              add the path 'C:\Python27\Scripts' location as a new system variable.
