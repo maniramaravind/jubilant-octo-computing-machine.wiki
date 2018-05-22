@@ -113,3 +113,5 @@ General Options:
            5. Click on 'OK' button and close all dialogues.
 
 * Check the installation of the pip package by typing 'pip' in the command window, now it should gives message as mentioned before.
+
+------------------------------------pip installation-------------------------------------------
