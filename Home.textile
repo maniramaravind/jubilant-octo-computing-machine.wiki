@@ -163,9 +163,13 @@ To get familiar with the python coding, let's get started with the basic program
      Installing collected packages: future, python-whois
      Successfully installed future-0.16.0 python-whois-0.7.0
    -----------Running of who-is- command--------------------
-   import who-is
-   w = whois.whois('website for which we want to know the information')
-   print('w') - it will give all details about the specified website, if we want to print the specific information, then 
+   * import who-is
+   * w = whois.whois('website for which we want to know the information')
+   * print('w')
+   * print('w.expiration_date')
+
+
+   * it will give all details about the specified website, if we want to print the specific information, then 
    we can specify the required information to be printed, for example w.expiration_date - will give the expiration date of 
    the specific website 
   
