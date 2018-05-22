@@ -123,6 +123,9 @@ In order to write python program, it is recommended to install python program ed
               ------------------------------------Python Text Editor-----------------------
 
               ------------------------------------Python Programming startup-----------------------
+As this part will go through the python programming in Python 2.x.x:
+Python command to print a simple word, 'Hello World!' would be,
+   print('Hello World!')
 
 To get familiar with the python coding, let's get started with the basic programs found from the website, http://www.pythonforbeginners.com/code-snippets-source-code/python-code-examples,
 
