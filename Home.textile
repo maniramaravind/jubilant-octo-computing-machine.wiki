@@ -115,3 +115,5 @@ General Options:
 
 * Check the installation of the pip package by typing 'pip' in the command window, now it should gives message as mentioned before.
               ------------------------------------pip installation------------------------------------
+
+Now, we have successfully installed Python and pip package, we are ready to dive into the python program.
