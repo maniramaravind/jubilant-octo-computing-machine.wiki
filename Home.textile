@@ -136,5 +136,7 @@ As this part will go through the python programming in Python 2.x.x:
 To get familiar with the python coding, let's get started with the basic programs found from the website, http://www.pythonforbeginners.com/code-snippets-source-code/python-code-examples,
 
 1. Python Who-is library/Function:
-   This library/package is used to query a website's server name, and to parse the available information about the website's server. Inorder to use it, we have to install the package with the help of pip.
-     In the cmd, just type the command "pip install python-whois"
+   * This library/package is used to query a website's server name, and to parse the available information about the 
+     website's server. Inorder to use it, we have to install the package with the help of pip.
+   * In the cmd, just type the command "pip install python-whois" - which will download and install the required files 
+     related to the who-is library 
