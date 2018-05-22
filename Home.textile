@@ -124,4 +124,7 @@ In order to write python program, it is recommended to install python program ed
 
               ------------------------------------Python Programming startup-----------------------
 
+To get familiar with the python coding, let's get started with the basic programs found from the website, http://www.pythonforbeginners.com/code-snippets-source-code/python-code-examples,
 
+1. Python Who-is library/Function:
+   This library/package is used to query a website's server name, and to parse the available information about the website's server 
