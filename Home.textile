@@ -140,7 +140,7 @@ To get familiar with the python coding, let's get started with the basic program
      website's server. Inorder to use it, we have to install the package with the help of pip.
    * In the cmd, just type the command "pip install python-whois" - which will download and install the required files 
      related to the who-is library
-   * If the package is installed correctly, then it will give the following information:
+   * If the who-is package is installed correctly, then it will give the following information:
      C:\Users\ramasamy.a>pip install python-whois
      Collecting python-whois
      Downloading 
