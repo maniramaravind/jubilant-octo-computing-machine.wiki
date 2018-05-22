@@ -117,4 +117,4 @@ General Options:
               ------------------------------------pip installation------------------------------------
 
 Now, we have successfully installed Python and pip package, we are ready to dive into the python program.
-I don't have much experience with python programming,
+In order to write python program, it is recommended to install python program editor (Text editor) software, i recommend to install/use the Komodo editor(since it is a free version and easy to use), You can download it just by googling or simply you can find the .exe file in this location https://www.activestate.com/komodo-ide/downloads/edit.
