@@ -40,6 +40,7 @@ To verify the installation of Python, open the command prompt by typing 'cmd' in
 
 If you get the information as above then Python is successfully installed in your machine, the instalation of python has been completed
                     ----------------------- Python Installation ---------------------------------
+                    ----------------------- pip Installation ------------------------------------
 
 Once the Python is installed, then the next consecutive step would be installing a package called Python pip, pip is an abbreviation for  'Pip installs packages' or 'Pip installs python' or 'preferred installer program'. Pip is a tool/a package used to install and manage the available python libraries/packages.
 
@@ -113,5 +114,4 @@ General Options:
            5. Click on 'OK' button and close all dialogues.
 
 * Check the installation of the pip package by typing 'pip' in the command window, now it should gives message as mentioned before.
-
-------------------------------------pip installation-------------------------------------------
+              ------------------------------------pip installation-------------------------------------------
