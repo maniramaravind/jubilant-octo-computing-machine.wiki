@@ -53,8 +53,7 @@ PIP Installation as follows,
 
 * just type pip in the command prompt and if the pip is installed correctly then it will give information as follows,
 
-'
-Usage:
+"Usage:
   pip <command> [options]
 
 Commands:
@@ -102,4 +101,4 @@ General Options:
                               Don't periodically check PyPI to determine
                               whether a new version of pip is available for
                               download. Implied with --no-index.
-  --no-color                  Suppress colored output '
+  --no-color                  Suppress colored output "
