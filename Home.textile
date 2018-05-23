@@ -176,7 +176,7 @@ To get familiar with the python coding, let's get started with the basic program
    -----------Running of who-is- command--------------------
 
 2. Magic-8-Ball or Demonstration of random module:
-   Main usage of random module would be generating, it generates a random numer among the given number range.
+   * Main usage of random module would be generating, it generates a random number among the given number range.
   
      
    
