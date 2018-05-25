@@ -177,6 +177,40 @@ To get familiar with the python coding, let's get started with the basic program
 
 2. Magic-8-Ball or Demonstration of random module:
    * Main usage of random module would be generating, it generates a random number among the given number range.
-  
-     
+     To use the function, we have to import the module 'random'
+   * import random
+     print('The random answer generator begins here')
+     ans = True;
+     while ans:
+     Input = raw_input("Enter a number between 0 - 7, to get to know what so called fate:")
+    
+     answer = random.randint(0,7)
+    
+     if Input == "":
+        sys.exit()
+    
+     elif answer == 0:
+        print"You will get what you deserve"
+    
+     elif answer == 1:
+        print"You will get more than what you deserve"
+    
+     elif answer == 2:
+        print"You will get less than what you deserve"
+    
+     elif answer == 3:
+        print"You will get nothing"
+    
+     elif answer == 4:
+        print"You will get something"
+    
+     elif answer == 5:
+        print"You will get, yes"
+    
+     elif answer == 6:
+        print"You will get, yes what you think....:)"
+    
+     elif answer == 7:
+        print"Tschuss"
+---------------------End of Randint Module----------------
    
