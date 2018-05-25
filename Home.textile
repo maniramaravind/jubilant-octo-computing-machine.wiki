@@ -212,5 +212,5 @@ To get familiar with the python coding, let's get started with the basic program
     
      elif answer == 7:
         print"Tschuss"
----------------------End of Randint Module----------------
+   ---------------------End of Randint Module----------------
    
